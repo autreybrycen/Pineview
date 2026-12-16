@@ -433,3 +433,10 @@ ul { padding-left: 1.2em; }
   .nav .nav-mobile-cta .btn--primary { color: var(--white); }
   .nav .nav-mobile-cta .btn--ghost { border-color: var(--ink); }
 }
+
+/* Terms and Privacy pages */
+.legal { max-width: 760px; }
+.legal h2 { font-size: 1.35rem; margin: 2em 0 .5em; }
+.legal p, .legal li { line-height: 1.65; }
+.legal ul { padding-left: 1.2em; }
+.legal .legal-meta { color: var(--gray, #777); font-size: .95rem; }
