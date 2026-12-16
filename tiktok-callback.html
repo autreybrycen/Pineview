@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>TikTok connected - Pineview</title>
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:560px;margin:60px auto;padding:0 20px;color:#1c2b3a}h1{font-size:22px}code{display:block;word-break:break-all;background:#eef3f8;padding:12px;border-radius:6px}</style></head>
+<body><h1>Pineview Tools</h1><p id="msg">Finishing TikTok sign-in...</p><code id="code" hidden></code>
+<script>
+var p=new URLSearchParams(location.search),c=p.get('code'),e=p.get('error');
+var m=document.getElementById('msg'),k=document.getElementById('code');
+if(c){m.textContent='TikTok is connected. Copy this code into the Pineview tool on the Mac:';k.textContent=c;k.hidden=false;}
+else if(e){m.textContent='TikTok sign-in did not finish: '+e;}
+else{m.textContent='This page finishes TikTok sign-in for Pineview Tools.';}
+</script></body></html>
